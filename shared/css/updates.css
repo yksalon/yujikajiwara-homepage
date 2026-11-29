@@ -23,33 +23,14 @@
 }
 
 
-/* Instagram動画の埋め込み（トップページ）2026-11 追加 */
+/* 動画（トップページ）2026-11 追加 */
 #sec05 {
 	text-align: center;
 	margin: 6px auto 10px;
 }
-#sec05 iframe {
+#sec05 video{
 	width: 100%;
 	max-width: 400px;
-	height: 720px;
-	border: 0;
-	background-color: #fff;
-}
-
-
-/* Instagram動画だけを表示するための切り取り（2026-11 追加） */
-#sec05 .ig-crop {
-	width: 100%;
-	max-width: 400px;
-	aspect-ratio: 9 /14.8;
-	overflow: hidden;
-	margin: 0 auto;
-}
-#sec05 .ig-crop iframe {
-	width: 100%;
-	max-width: none;
-	height: 140%;
-	margin-top: -16%;
-	border: 0;
-	background-color: #fff;
+	height: auto;
+	background-color: #000;
 }
