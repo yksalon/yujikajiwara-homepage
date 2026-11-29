@@ -41,15 +41,15 @@
 #sec05 .ig-crop {
 	width: 100%;
 	max-width: 400px;
-	aspect-ratio: 9 / 16;
+	aspect-ratio: 9 /14.8;
 	overflow: hidden;
 	margin: 0 auto;
 }
 #sec05 .ig-crop iframe {
 	width: 100%;
 	max-width: none;
-	height: 137.8%;
-	margin-top: -14%;
+	height: 140%;
+	margin-top: -16%;
 	border: 0;
 	background-color: #fff;
 }
